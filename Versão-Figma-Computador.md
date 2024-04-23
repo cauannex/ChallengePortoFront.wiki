@@ -1,0 +1,1 @@
+Versão da estilização do figma para computador vai do 1 ao 7
